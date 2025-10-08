@@ -1,0 +1,10 @@
+# Node / build
+node_modules/
+dist/
+coverage/
+.vscode/
+.DS_Store
+
+# Env / secrets
+.env
+.env.*

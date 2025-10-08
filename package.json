@@ -1,0 +1,17 @@
+{
+  "name": "almacen-multinube",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "echo \"Usa scripts por paquete (api/frontend/worker)\"",
+    "dev": "echo \"Usa npm run dev -w apps/api o apps/frontend\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
